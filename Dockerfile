@@ -19,7 +19,6 @@ RUN apt-get update && apt-get install -y \
 
 COPY requirements.txt .
 
-# ۳. نصب پکیج‌های پایتون با استفاده از میرور پایتون اروان‌کلاد
 RUN pip install --no-cache-dir --default-timeout=1000 \
     --index-url https://mirror-pypi.runflare.com/simple \
     --trusted-host mirror-pypi.runflare.com \
