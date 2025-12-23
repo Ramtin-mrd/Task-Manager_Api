@@ -5,11 +5,9 @@ WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
 
-# ۱. تغییر مخازن سیستم‌عامل دبیان به آینه اروان‌کلاد
 RUN sed -i 's/deb.debian.org/mirror.arvancloud.ir/g' /etc/apt/sources.list.d/debian.sources || \
     sed -i 's/deb.debian.org/mirror.arvancloud.ir/g' /etc/apt/sources.list
 
-# ۲. آپدیت و نصب پیش‌نیازهای سیستم‌عامل
 RUN apt-get update && apt-get install -y \
     postgresql-client \
     libpq-dev \
